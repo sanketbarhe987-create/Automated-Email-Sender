@@ -1,0 +1,11 @@
+{
+  "java.project.referencedLibraries": [
+    "lib\\jakarta.activation.jar.jar",
+    "lib\\jakarta.mail.jar",
+    "c:\\Users\\Admin\\OneDrive\\error_work\\OneDrive\\Desktop\\Java\\AutomatedEmailSender\\AutomatedEmailSender\\lib\\jakarta.mail.jar",
+    "c:\\Users\\Admin\\OneDrive\\error_work\\OneDrive\\Desktop\\Java\\AutomatedEmailSender\\AutomatedEmailSender\\lib\\jakarta.activation.jar.jar"
+  ],
+  "java.project.sourcePaths": [
+    "src"
+  ]
+}
